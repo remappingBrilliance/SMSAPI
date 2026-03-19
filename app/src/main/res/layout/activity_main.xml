@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Default SMS App Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Default SMS App"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/default_sms_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Default SMS App: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/mms_mode_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MMS Mode: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Note: Setting this app as default allows MMS to be sent directly in the background. Otherwise, MMS will open the messaging app for user confirmation."
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btn_set_default_sms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Set as Default SMS App" />
+
+        </LinearLayout>
+
+        <!-- Permissions Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Permissions"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/permission_sms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SMS: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/permission_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone State: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/permission_internet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Internet: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/permission_notifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Notifications: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/permission_overlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Draw Over Apps: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_request_permissions"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Request Permissions"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btn_grant_overlay"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Grant Overlay" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- API Settings Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="API Settings"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="API Host"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_api_host"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="dashboard.agcloud.com.au"
+                android:inputType="textUri"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="API Key"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_api_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="your_api_key"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+            <CheckBox
+                android:id="@+id/check_polling_enabled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Poll for outbound messages"
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Poll Interval (seconds)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_poll_interval"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="5"
+                android:inputType="number"
+                android:layout_marginBottom="12dp" />
+
+        </LinearLayout>
+
+        <!-- Timeout Settings -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Timeout Settings"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Connect Timeout (ms)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_connect_timeout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="10000"
+                android:inputType="number"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Read Timeout (ms)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_read_timeout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="30000"
+                android:inputType="number"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Max Retries"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_max_retries"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="3"
+                android:inputType="number"
+                android:layout_marginBottom="12dp" />
+
+        </LinearLayout>
+
+        <!-- Endpoint Settings -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="API Endpoints"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Receive Endpoint (POST incoming)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_endpoint_receive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="/receive"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Outbound Endpoint (GET to send)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_endpoint_outbound"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="/send"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Status Endpoint (POST delivery status)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_endpoint_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="/status"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Call CDR Endpoint (POST call metadata)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_endpoint_call_cdr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="/api/v1/public/call/cdr"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Call Recording Endpoint (POST call audio)"
+                android:textSize="12sp"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/edit_endpoint_call_recording"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="/api/v1/public/call/recording"
+                android:inputType="text"
+                android:layout_marginBottom="12dp" />
+
+        </LinearLayout>
+
+        <!-- Call Logging Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Logging"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CDR requires READ_CALL_LOG and READ_PHONE_STATE. Recording uses the dialer's built-in recorder via the Call Recording Assistant accessibility service, then uploads via READ_MEDIA_AUDIO."
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:id="@+id/permission_call_log"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Call Log: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/permission_record_audio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Read Media Audio: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/accessibility_service_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Call Recording Assistant: Checking..."
+                android:textSize="14sp"
+                android:layout_marginBottom="10dp" />
+
+            <CheckBox
+                android:id="@+id/check_cdr_enabled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Record call metadata (number, duration, direction)"
+                android:textSize="14sp"
+                android:layout_marginBottom="6dp" />
+
+            <CheckBox
+                android:id="@+id/check_call_record_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Record call content (audio, uploaded for transcription)"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/check_use_accessibility_record"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Use Accessibility Services to try to press Record on every call"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Note: The dialer records both call legs and saves to Recordings/CallRecordings/. The app picks up the file after the call ends and uploads it. Enable the Call Recording Assistant in Accessibility settings first."
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginTop="4dp" />
+
+            <Button
+                android:id="@+id/btn_upload_existing_recordings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Upload Existing Recordings"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/text_upload_existing_note"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scans Recordings/CallRecordings for any files not yet uploaded and sends them. No CDR is posted for manual uploads — only the recording with approximate timestamps."
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginTop="2dp" />
+
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btn_save"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Save Settings"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_reset"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Reset Defaults" />
+
+        </LinearLayout>
+
+        <!-- Status Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Service Status"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/status_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Service status: Unknown"
+                android:textSize="14sp"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btn_test_connection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Test API Connection" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

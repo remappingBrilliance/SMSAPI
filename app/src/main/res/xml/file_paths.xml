@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cache directory for MMS PDU files (direct sending) -->
+    <cache-path name="mms_pdu" path="mms/" />
+    <!-- Cache directory for MMS attachments (intent-based sending) -->
+    <cache-path name="mms_attachments" path="mms_attachments/" />
+    <!-- Fallback: entire cache directory -->
+    <cache-path name="cache" path="." />
+</paths>

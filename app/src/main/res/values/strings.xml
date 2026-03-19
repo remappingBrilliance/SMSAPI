@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SMSAPI</string>
+    <string name="accessibility_service_description">Automatically taps the Record button in the phone dialer when a call is answered, enabling hands-free call recording upload to the API.</string>
+</resources>
